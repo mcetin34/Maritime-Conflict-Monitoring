@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+beautifulsoup4
+sqlalchemy
+psycopg2-binary
+matplotlib
+seaborn
+geopandas
+scipy
+scikit-learn
+joblib
+jupyter
